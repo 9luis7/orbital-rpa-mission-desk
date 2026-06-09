@@ -1,5 +1,7 @@
 # Orbital RPA Mission Desk
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/9luis7/orbital-rpa-mission-desk/blob/main/notebooks/Orbital_RPA_Mission_Desk.ipynb)
+
 POC de RPA com dados espaciais publicos para a Global Solution 2026 da FIAP, disciplina AI for RPA.
 
 O projeto simula um robo de apoio a exploracao espacial. Ele coleta eventos naturais ativos monitorados pela NASA, consulta a posicao atual da Estacao Espacial Internacional, cruza os dados e gera arquivos tecnicos para analise.
